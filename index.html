@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Conexión Emocional | Proyecto de Aula</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#ff7b00,#ffb347);
+    color:white;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.logo{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid white;
+    box-shadow:0 0 25px rgba(0,0,0,.3);
+}
+
+h1{
+    font-size:3rem;
+    margin:20px 0;
+}
+
+.sub{
+    max-width:600px;
+    font-size:1.2rem;
+}
+
+.info{
+    margin-top:25px;
+    background:rgba(255,255,255,.2);
+    padding:20px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+
+section{
+    padding:50px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:2rem;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,.2);
+    padding:20px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+audio,video{
+    width:100%;
+    margin-top:15px;
+    border-radius:15px;
+}
+
+.comic{
+    width:100%;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+.boton{
+    display:inline-block;
+    margin-top:15px;
+    background:white;
+    color:#ff7b00;
+    padding:12px 20px;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(0,0,0,.2);
+}
+
+@media(max-width:600px){
+    h1{
+        font-size:2rem;
+    }
+
+    .logo{
+        width:130px;
+        height:130px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="Logo.jpeg" class="logo">
+
+<h1>Conexión Emocional</h1>
+
+<p class="sub">
+Escuchar, comprender y expresar nuestras emociones nos ayuda a crear una mejor conexión con nosotros mismos y con las personas que nos rodean.
+</p>
+
+<div class="info">
+🏫 CECyT 8 "Narciso Bassols"<br>
+👩‍🏫 Profesora: Bedolla Sámano Jaqueline<br>
+👥 Grupo: 2IM3
+</div>
+
+</header>
+
+<section>
+
+<h2>🎬 Recursos del Proyecto</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🎵 Música - Café Sin Azúcar</h3>
+<audio controls>
+<source src="Cafe_Sin_Azucar.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<div class="card">
+<h3>🎙 Entrevistas a compañeros del CECyT</h3>
+<audio controls>
+<source src="Entrevistas_CECyT.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<div class="card">
+<h3>🎬 TikTok del Proyecto</h3>
+<video controls>
+<source src="Tiktok_ProyectoAula.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="card">
+<h3>🖼 Cómic</h3>
+<img src="Comic.jpeg" class="comic">
+</div>
+
+<div class="card">
+<h3>📊 Presentación de espectaculares</h3>
+<a class="boton" href="proyectoaulaespectaculares2IM3.pdf" target="_blank">
+Abrir presentación
+</a>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Proyecto de Aula - Conexión Emocional</h3>
+
+<p>
+CECyT 8 "Narciso Bassols" | Grupo 2IM3
+</p>
+
+</footer>
+
+</body>
+
+</html>
